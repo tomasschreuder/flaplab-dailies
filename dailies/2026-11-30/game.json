@@ -1,0 +1,23 @@
+{
+  "title": "Flappy Donnarumma: He Flapped At The Corner (Giant)",
+  "bird": "bird.png",
+  "pillar": "pillar.png",
+  "background": "sky.png",
+  "settings": {
+    "gravity": 0.075,
+    "jumpForce": 3.4,
+    "scrollSpeed": 2.4,
+    "birdSize": 140,
+    "pillarGap": 272,
+    "pillarSpacing": 340,
+    "pillarProportional": true,
+    "pillar2OnTop": false,
+    "birdControlMode": "flap",
+    "groundColor": "#1f4d16",
+    "grassColor": "#4a9a2e"
+  },
+  "slot": "trending",
+  "story": "Man City were seven minutes from winning at the Emirates. Then Gianluigi Donnarumma flapped at a corner, missed the ball, and Jurrien Timber made it 2-2. You are a giant, floaty Donnarumma. Every flap drifts. Please stay away from the corner flags.",
+  "inspiration": "Arsenal 2-2 Manchester City, Premier League, Emirates Stadium, Sun 2026-11-29: Donnarumma flapped at an inswinging 83rd-minute corner, missed, and the ball went in off Jurrien Timber; VAR found no foul on the keeper (AP https://apnews.com/article/premier-league-arsenal-city-liverpool-everton-united-30c0561ab7c41b3d559c76cbce8b6bd3, BBC live cjr4gwnw4674t). 'Donnarumma', 'Arsenal', '#ARSMCI' and 'Timber' were trending worldwide on X on the evening of 2026-11-29 (X story 2127108585565917231). He flapped, so now he's the Flappy bird. Archetype: Chaos (Giant + Moon Gravity): bird 140, gap 272, gravity 0.075, jump 3.4 (apex ~77), speed 2.4, spacing 340. The 1.96 m keeper barely fits, and every flap drifts like a missed punch. Bird: Commons 'Norway Italy - June 2025 B 33 - Gianluigi Donnarumma (close-up)' in his keeper kit, cut out with rembg birefnet-general-lite (true alpha). Pillar: Commons 'Red football corner flag' (Arsenal red), cut out with the flag at the top facing the gap. Sky: Commons 'Emirates stadium.jpg' interior crop, converted to PNG. Rolling 7-day window: adds the missing floaty and Giant day after Twitchy (11-24), Afterburner (11-25) and Classic-ish (11-26).",
+  "repostHints": ["r/soccer", "r/Gunners", "r/MCFC", "r/PremierLeague", "r/FlappyLab"]
+}
