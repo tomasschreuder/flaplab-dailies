@@ -1,0 +1,24 @@
+{
+  "title": "Flappy Don Cheadle: Photoshopped Into Art (HARD)",
+  "bird": "bird.png",
+  "pillar": "pillar.png",
+  "background": "sky.png",
+  "pillar2": "pillar2.png",
+  "settings": {
+    "gravity": 0.46,
+    "jumpForce": 6.6,
+    "scrollSpeed": 8,
+    "birdSize": 44,
+    "pillarGap": 74,
+    "pillarSpacing": 400,
+    "pillarProportional": false,
+    "pillar2OnTop": true,
+    "birdControlMode": "flap",
+    "groundColor": "#5a4a32",
+    "grassColor": "#b8962e"
+  },
+  "slot": "meme",
+  "story": "You are Don Cheadle's grin, photoshopped into the Last Supper for Don Cheadle Day. Squeeze between the Mona Lisa and The Scream, which are not happy about the intruder.",
+  "inspiration": "Don Cheadle Day, 7th annual: @Schaffrillas called on X (2026-11-28 PT evening) for people to photoshop the same smiling Don Cheadle photo into video game covers, posters and famous paintings for his birthday on 2026-11-29 (MemeStand: https://memestand.com/meme/don-cheadle-day/). Archetype: Needle - a face that does not belong has to thread tiny gaps (bird 44, gap 74, speed 8). Bird: Wikimedia Commons 'Don Cheadle at Jimmy Kimmel Live! (cropped)' cut out with rembg birefnet. Pillars: Mona Lisa and The Scream (public domain, Wikimedia Commons) in drawn gold frames; sky: Last Supper (Wikimedia Commons).",
+  "repostHints": ["r/memes", "r/marvelstudios", "r/photoshopbattles", "r/FlappyLab"]
+}
