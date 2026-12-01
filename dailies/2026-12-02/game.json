@@ -1,0 +1,28 @@
+{
+  "title": "Flappy Kirby: Why Flap When You Can Puff (Hold To Float)",
+  "bird": "bird.gif",
+  "pillar": "pillar.png",
+  "background": "sky.png",
+  "settings": {
+    "gravity": 0.1,
+    "jumpForce": 3.0,
+    "scrollSpeed": 2.7,
+    "birdSize": 66,
+    "pillarGap": 186,
+    "pillarSpacing": 310,
+    "pillarProportional": true,
+    "pillar2OnTop": false,
+    "birdControlMode": "fly",
+    "groundColor": "#6b4a2b",
+    "grassColor": "#3f9a2c"
+  },
+  "slot": "fun",
+  "story": "You are Kirby, cheeks full of air, drifting toward the World Beyond. Hold to puff up and float past towers of Gordos, the one enemy you can never inhale.",
+  "inspiration": "Nintendo dated Kirby and the World Beyond for 4 March 2027 on Switch 2 in a new trailer on 2026-12-01 (Kirby and Nintendo trending worldwide on X 2026-12-01; X story https://x.com/i/trending/2127766149677150270; Gematsu/VGC/Nintendo Life 2026-12-01), along with pink Kirby Joy-Con 2 and a $79.99 game-key-card physical edition. Kirby has never needed to flap: he swallows air and hovers, so the physics is the joke. Archetype: Hover (hold-to-fly, gravity 0.1, thrust 3.0). Bird: KSSU puffed-hover Kirby art (WiKirby) as a looping puff GIF; pillars: stacked Gordo (Kirby Mass Attack art); sky: official World Beyond screenshot 07 (arch valley). Chosen over Michael Caine's death (Italian Job Minis, Speed Demon) and the Tesla Roadster thruster-kickflip clip (Afterburner; Tesla already used 2026-11-11) because only Kirby turns hold-to-float into the punchline, and it fills the week's missing fly + GIF quota.",
+  "repostHints": [
+    "r/Kirby",
+    "r/NintendoSwitch",
+    "r/gaming",
+    "r/FlappyLab"
+  ]
+}
