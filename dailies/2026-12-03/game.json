@@ -1,0 +1,28 @@
+{
+  "title": "Flappy Ryan Gosling: Literally Me In A Starfighter",
+  "bird": "bird.png",
+  "pillar": "pillar.png",
+  "background": "sky.gif",
+  "settings": {
+    "gravity": 0.56,
+    "jumpForce": 11.2,
+    "scrollSpeed": 8.2,
+    "birdSize": 54,
+    "pillarGap": 168,
+    "pillarSpacing": 440,
+    "pillarProportional": true,
+    "pillar2OnTop": false,
+    "birdControlMode": "fly",
+    "groundColor": "#1c1c26",
+    "grassColor": "#b3121a"
+  },
+  "slot": "recognisable",
+  "story": "You are Ryan Gosling as rogue pilot Kade Auberon, and the Star Wars: Starfighter teaser just broke Lucasfilm's view record. Hold to punch the throttle through deep space and don't touch the red lightsabers.",
+  "inspiration": "Star Wars: Starfighter teaser + poster (Lucasfilm, 2026-11-30; https://www.starwars.com/news/star-wars-starfighter-trailer) broke the Lucasfilm trailer record with 126M views in 24h (X story https://x.com/i/trending/2128173215428292863, 2026-12-02); teaser shows Gosling in the cockpit and an ominous red lightsaber igniting, and timelines run the 'literally me' Gosling meme. Bird = Gosling/Kade cutout from the official teaser poster (logo overlay painted out); pillars = red-bladed lightsaber (real Graflex hilt cutout + glowing red blade); sky = animated GIF of the Hubble Ultra Deep Field with parallax hyperspace streaks and blaster bolts. Archetype: Afterburner (hold-to-fly at speed 8.2) — a starfighter pilot should thrust, not flap. Other candidates: Drake (Spotify Wrapped 2026 US top-artist odds + Fortnite Captain X tease, 12-02), Michael Jackson Thriller video 43rd anniversary (12-02).",
+  "repostHints": [
+    "r/StarWars",
+    "r/RyanGosling",
+    "r/starwarsmemes",
+    "r/FlappyLab"
+  ]
+}
